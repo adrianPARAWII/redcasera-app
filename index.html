@@ -612,7 +612,7 @@
       </div>
 
       <div class="mac-note">
-        <p>En Mac hace falta tener Homebrew (brew.sh) instalado para WireGuard. Además, la primera vez debes abrir Terminal y ejecutar este comando porque la app no está firmada por Apple:</p>
+        <p>En Mac no hace falta instalar nada más: el motor de la VPN va dentro de la app. Solo la primera vez debes abrir Terminal y ejecutar este comando porque la app no está firmada por Apple:</p>
         <pre><code>xattr -cr /Applications/RedCasera.app && codesign --force --deep -s - /Applications/RedCasera.app</code></pre>
       </div>
     </section>
